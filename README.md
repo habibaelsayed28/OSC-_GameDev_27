@@ -12,8 +12,8 @@ This repository contains all the materials, presentations, and project files for
 * **📊 Slides:** [Session 1 Slides](./Session_1_IntroToGodot27/Session_1_Slides_gameDev27.pptx)
 * **📝 Task:** [Session 1 Task](./Session_1_IntroToGodot27/Session_1_Task_.pdf)
 
-### 🔹 Session 02: Animations and TileMaps
+### 🔹 Session 02: Game Development
 
-- 📁 Session Folder: [Open Folder](./Session_2_Materials)
-- 📊 Slides: [Session 2 Slides](./Session_2_Materials/Slides)
-- 📝 Task: [Session 2 Task](./Session_2_Materials/Task)
+- 📁 Session Folder: [Open Folder](./Session%202%20Materials)
+- 📊 Slides: [Session 2 Slides](./Session%202%20Materials/Session_2_Slides_gameDev%2727.pdf)
+- 📝 Task: [Session 2 Task](./Session%202%20Materials/Task_session_2.pdf)
