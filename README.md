@@ -21,5 +21,5 @@ This repository contains all the materials, presentations, and project files for
 ### 🔹 Session 03: instantiation, signals and Autoload
 
 - 📁 Session Folder: [Open Folder](./Session_3_material_)
-- 📊 Slides: [Session 3 Slides](./Session_3_material_/Session_3_Slides_gameDev27.pdf)
+- 📊 Slides: [Session 3 Slides](./Session_3_material_/_Session_3_Slides_gameDev'27%20(1).pdf)
 - 📝 Task: [Session 3 Task](./Session_3_material_/Task3.pdf)
